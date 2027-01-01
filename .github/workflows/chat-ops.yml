@@ -9,7 +9,7 @@ jobs:
     if: startsWith(github.event.comment.body, '/lint') || startsWith(github.event.comment.body, '/stage')
     steps:
       - name: Slash Command Dispatch
-        uses: peter-evans/slash-command-dispatch@v5.0.2
+        uses: peter-evans/slash-command-dispatch@v5.0.4
         with:
           commands: lint, stage
           permission: admin
